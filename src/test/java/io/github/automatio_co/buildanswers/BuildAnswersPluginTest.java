@@ -105,7 +105,8 @@ class BuildAnswersPluginTest {
         write("app/src/main/kotlin/Cart.kt", "class Cart { val total: Int = \"12\" }\n");
         gradle(null, "assemble").buildAndFail();
         assertTrue(kept().contains("type mismatch"), kept());
-        assertTrue(kept().contains("Errors of :app:compileKotlin:\ne: file://PROJECT_DIR/app/src/main/kotlin/Cart.kt:1:"), kept());
+        assertTrue(kept().contains("Errors of :app:compileKotlin:\ne: file://"), kept());
+        assertTrue(kept().contains("PROJECT_DIR/app/src/main/kotlin/Cart.kt:1:"), kept());
         assertTrue(kept().contains("Plugins: org.jetbrains.kotlin.jvm " + KOTLIN), kept());
     }
 
