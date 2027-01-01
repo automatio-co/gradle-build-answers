@@ -4,7 +4,7 @@
 
 A Gradle plugin for the moment after `BUILD FAILED`. It keeps the errors of the failed build in a file. When you run `./gradlew askAboutFailure`, an AI agent at [automatio.ai](https://automatio.ai), a large language model with a web search, reads that file, looks through documentation, release notes and issue trackers for your versions, and tells you the likely cause and the fix, with links.
 
-**Nothing is sent before you run that task.** You can read the file first: it is exactly what leaves your computer. Passwords, tokens, mail addresses, private addresses and host names are replaced in the usual places. That does not find every secret. Your source code is not sent, apart from the lines a compiler or a test quotes in its error. The answer comes from a language model and can be wrong: check it before you act on it.
+**Nothing is sent before you run that task**, unless you switch on `askOnFailure`. You can read the file first: it is exactly what leaves your computer. Passwords, tokens, mail addresses, private addresses and host names are replaced in the usual places. That does not find every secret. Your source code is not sent, apart from the lines a compiler or a test quotes in its error. The answer comes from a language model and can be wrong: check it before you act on it.
 
 ## Example
 
