@@ -4,7 +4,6 @@ permissions: { contents: read }
 jobs:
   test:
     runs-on: ${{ matrix.os }}
-    continue-on-error: true
     timeout-minutes: 20
     strategy:
       fail-fast: false
